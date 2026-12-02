@@ -14,7 +14,8 @@ LINE = (
     "of mozzarella, a tomato sauce stirred with 100 g of Greek yoghurt, and "
     "mushrooms and peppers. Twenty-five minutes at 220\u00b0C in a normal oven, "
     "and it comes out blistered and stretchy. One kilo, eight slices \u2014 and "
-    "the only thing heavy about it is the protein count."
+    "the only heavy thing is the protein count \u2014 your waistline won\u2019t "
+    "notice a kilo."
 )
 
 
